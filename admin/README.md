@@ -1,4 +1,4 @@
-# AyushDrive Online Booking System
+# Voyago Online Booking System
 
 ## Features
 - User Registration & Login
@@ -21,6 +21,6 @@
 
 ## Installation
 1. Copy project to htdocs
-2. Import ayushdrive.sql
+2. Import voyago.sql
 3. Start Apache and MySQL
 4. Open http://localhost/booking/
