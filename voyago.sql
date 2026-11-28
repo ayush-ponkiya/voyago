@@ -134,8 +134,8 @@ CREATE TABLE `vehicles` (
 --
 
 INSERT INTO `vehicles` (`id`, `vehicle_name`, `vehicle_type`, `registration_no`, `price_per_day`, `image`, `status`, `created_at`, `fuel_type`, `seats`) VALUES
-(2, 'Mahindra Thar', 'Mnnual', '232523', 24.00, 'car1.jpg', 'Available', '2026-07-25 11:22:38', NULL, NULL),
-(3, 'Kal Seltos', 'Automatic', '5648', 76.00, '15025241689_77d8f20911_o.jpg', 'Available', '2026-07-28 04:57:31', NULL, NULL),
+(2, 'Mahindra Thar', 'Manual', '232523', 24.00, 'car1.jpg', 'Available', '2026-07-25 11:22:38', NULL, NULL),
+(3, 'Kia Seltos', 'Automatic', '5648', 76.00, '15025241689_77d8f20911_o.jpg', 'Available', '2026-07-28 04:57:31', NULL, NULL),
 (4, 'Audi A4', 'Automatic', '9090', 65.00, '14976101896_78917d6a48_o.jpg', 'Available', '2026-07-31 04:35:56', NULL, NULL),
 (5, 'BMW 330e', 'Automatic', '8000', 5500.00, '15933424494_659fab0d8b_o.jpg', 'Available', '2026-07-31 04:36:43', NULL, NULL),
 (6, 'Honda City', 'Automatic', '0890', 90.00, '16593176191_397f3637c5_o.jpg', 'Available', '2026-07-31 04:37:27', NULL, NULL);
