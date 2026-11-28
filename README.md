@@ -1,5 +1,7 @@
 # Voyago
 
+> This is a local demo project for learning. Default admin credentials (`admin` / `admin123`) are for local testing only. This project is not deployed anywhere.
+
 A vehicle booking platform built with PHP and MySQL. Users can browse cars, check daily prices, and book a car online. Includes user accounts and an admin side for managing vehicles and bookings.
 
 ## Features
